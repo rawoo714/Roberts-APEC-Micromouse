@@ -369,6 +369,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -1477,170 +1600,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_Push"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 1.27 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "SW_Push"
-				(at 0 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Push button switch, generic, two pins"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_Push_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Switch:SW_SPDT"
 			(pin_names
 				(offset 0)
@@ -2224,7 +2183,7 @@
 	)
 	(text "BATTERY\n"
 		(exclude_from_sim no)
-		(at 20.574 36.322 0)
+		(at 20.828 79.502 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -2233,19 +2192,6 @@
 			)
 		)
 		(uuid "30c7c36d-e08f-4e3b-84ad-87a388e46e0f")
-	)
-	(text "BUTTONS"
-		(exclude_from_sim no)
-		(at 13.462 79.248 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "86f1f494-fbb1-4b77-865d-cffcbc7a51bd")
 	)
 	(text "LEDS + BUZZER"
 		(exclude_from_sim no)
@@ -2266,34 +2212,20 @@
 		(uuid "03f5c3e6-582a-424f-9f7b-4f6a5e6599e1")
 	)
 	(junction
-		(at 50.8 21.59)
+		(at 38.1 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "15dc2a9b-59f3-40d3-ba6d-97de2b694fbe")
+		(uuid "4eabb477-687e-478a-9fdd-a78b314f1bd3")
 	)
 	(junction
-		(at 36.83 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2d625559-c1b3-498f-a867-b3fe843ac7bc")
-	)
-	(junction
-		(at 36.83 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "68a32ff7-21d2-432c-a628-12ffb6900cd6")
-	)
-	(junction
-		(at 50.8 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cf08d023-7670-4feb-baab-acc20cc8caa5")
-	)
-	(junction
-		(at 76.2 24.13)
+		(at 73.66 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea9e9022-ac5e-4c1c-a9e0-8d9baf61810c")
+	)
+	(no_connect
+		(at 58.42 36.83)
+		(uuid "7b4ff195-645b-484c-8fbc-9342bc61cea8")
 	)
 	(wire
 		(pts
@@ -2304,16 +2236,6 @@
 			(type default)
 		)
 		(uuid "06c64293-3269-40b1-9189-c16358f81873")
-	)
-	(polyline
-		(pts
-			(xy 12.7 38.1) (xy 86.36 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17034191-8abf-4856-8dc1-46c97db75691")
 	)
 	(wire
 		(pts
@@ -2337,33 +2259,13 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 21.59) (xy 50.8 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33d5a3f5-66d2-4325-a645-53c6ff11f2d4")
-	)
-	(wire
-		(pts
-			(xy 76.2 24.13) (xy 77.47 24.13)
+			(xy 73.66 67.31) (xy 74.93 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "402447d2-9053-4687-987f-1a18635be77e")
-	)
-	(wire
-		(pts
-			(xy 26.67 26.67) (xy 29.21 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a24720e-e63a-4be0-83cb-b7aac548d832")
 	)
 	(wire
 		(pts
@@ -2377,7 +2279,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 21.59) (xy 43.18 21.59)
+			(xy 58.42 31.75) (xy 63.5 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2387,63 +2289,13 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 69.85) (xy 36.83 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "631db891-2a2c-4d7e-99a4-06be5d32bc4e")
-	)
-	(wire
-		(pts
-			(xy 50.8 29.21) (xy 57.15 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ac04422-2513-4c00-8e03-04a1549e357a")
-	)
-	(wire
-		(pts
-			(xy 40.64 29.21) (xy 40.64 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8489d7fa-6d89-4e02-8ae4-e643baf0c0b0")
-	)
-	(wire
-		(pts
-			(xy 34.29 72.39) (xy 36.83 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87688ad2-ee0b-4d1f-9809-cae29dc0b21c")
-	)
-	(wire
-		(pts
-			(xy 26.67 24.13) (xy 30.48 24.13)
+			(xy 27.94 34.29) (xy 48.26 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "87c5cf11-adc9-4818-9162-46f7a7df42c3")
-	)
-	(wire
-		(pts
-			(xy 50.8 21.59) (xy 57.15 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8dabf867-4b04-4afd-b737-54e0c39c5750")
 	)
 	(wire
 		(pts
@@ -2457,23 +2309,13 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 22.86) (xy 76.2 24.13)
+			(xy 73.66 66.04) (xy 73.66 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "943b7e37-88a7-428b-afba-ce69a7fd18f1")
-	)
-	(wire
-		(pts
-			(xy 36.83 72.39) (xy 44.45 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94d01f63-7cea-4962-885e-f0e8947523a2")
 	)
 	(wire
 		(pts
@@ -2507,6 +2349,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 31.75) (xy 74.93 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae530921-e35d-4a45-b218-e7a86295b65b")
+	)
+	(wire
+		(pts
 			(xy 154.94 19.05) (xy 154.94 21.59)
 		)
 		(stroke
@@ -2537,26 +2389,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 53.34) (xy 54.61 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5277498-81ab-4283-ab66-f6a751c121f8")
-	)
-	(wire
-		(pts
-			(xy 40.64 29.21) (xy 50.8 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ceeab533-f0ff-4279-b3b1-23680f523156")
-	)
-	(wire
-		(pts
 			(xy 134.62 19.05) (xy 134.62 21.59)
 		)
 		(stroke
@@ -2564,26 +2396,6 @@
 			(type default)
 		)
 		(uuid "da57a5ce-05fc-4bae-a1b9-1875f5fc6a44")
-	)
-	(wire
-		(pts
-			(xy 34.29 53.34) (xy 36.83 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de169010-c550-4208-90a6-2705ae30d084")
-	)
-	(wire
-		(pts
-			(xy 36.83 50.8) (xy 36.83 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e887124a-d9c0-4259-823d-e26741d562b8")
 	)
 	(polyline
 		(pts
@@ -2607,16 +2419,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 53.34) (xy 44.45 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee995098-0363-4166-aa64-bf2a6d7e2da8")
-	)
-	(wire
-		(pts
 			(xy 135.89 62.23) (xy 135.89 64.77)
 		)
 		(stroke
@@ -2627,17 +2429,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 72.39) (xy 54.61 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8280e02-1905-436d-8b64-bc7931745629")
-	)
-	(wire
-		(pts
-			(xy 76.2 24.13) (xy 76.2 25.4)
+			(xy 73.66 67.31) (xy 73.66 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4955,16 +4747,6 @@
 		)
 		(uuid "056f5253-5566-407c-87e5-455ad77a3399")
 	)
-	(label "Set"
-		(at 34.29 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1266856a-c58e-40db-9d35-3cb5f5061907")
-	)
 	(label "LED_State1"
 		(at 182.88 78.74 180)
 		(effects
@@ -5015,26 +4797,6 @@
 		)
 		(uuid "5361e7f5-0f21-4289-ac76-8ac2b506015b")
 	)
-	(label "Start"
-		(at 34.29 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6c7689af-4ee2-4269-a055-41fccb2e3ce6")
-	)
-	(label "Set"
-		(at 184.15 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6ca9b0fe-9a14-44bc-8d5a-3d7ffb9ed96d")
-	)
 	(label "LED_State1"
 		(at 115.57 19.05 0)
 		(effects
@@ -5046,7 +4808,7 @@
 		(uuid "bfdd8c86-fc66-4eed-ae55-4cf69ac6f957")
 	)
 	(label "BAT_ADC"
-		(at 77.47 24.13 0)
+		(at 74.93 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5097,16 +4859,6 @@
 		)
 		(uuid "f5475187-279c-4b87-a75a-cb64b96d5bfe")
 	)
-	(label "Start"
-		(at 184.15 44.45 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f847997e-7932-4db3-a3a2-dba9226eac63")
-	)
 	(hierarchical_label "Buzzer"
 		(shape input)
 		(at 182.88 97.79 0)
@@ -5139,18 +4891,6 @@
 			(justify left)
 		)
 		(uuid "6f9d8a19-a2cf-4b84-b6b1-bbc423cf1c51")
-	)
-	(hierarchical_label "Start"
-		(shape output)
-		(at 184.15 44.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.1588)
-			)
-			(justify left)
-		)
-		(uuid "86f7d803-d2fa-44f5-a43f-f4c489b25e4a")
 	)
 	(hierarchical_label "LED_Thinking1"
 		(shape input)
@@ -5196,18 +4936,6 @@
 			(justify left)
 		)
 		(uuid "a9d1ccf8-a6c1-4230-8953-ffdda362db42")
-	)
-	(hierarchical_label "Set"
-		(shape output)
-		(at 184.15 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.1588)
-			)
-			(justify left)
-		)
-		(uuid "b24defac-2cf3-4eef-8fa6-a9937256564b")
 	)
 	(hierarchical_label "VBUS"
 		(shape bidirectional)
@@ -5300,7 +5028,7 @@
 	)
 	(symbol
 		(lib_id "Device:Fuse_Small")
-		(at 45.72 21.59 0)
+		(at 66.04 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5311,7 +5039,7 @@
 		(fields_autoplaced yes)
 		(uuid "0c8dc99f-9df6-4350-8160-4cb7dee4c4d6")
 		(property "Reference" "F1"
-			(at 45.72 16.51 0)
+			(at 66.04 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5321,7 +5049,7 @@
 			)
 		)
 		(property "Value" "5A 32V"
-			(at 45.72 19.05 0)
+			(at 66.04 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5331,7 +5059,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_0603_1608Metric"
-			(at 45.72 21.59 0)
+			(at 66.04 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5342,7 +5070,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/PANASONIC-ERBRE2R00V/C278558"
-			(at 45.72 21.59 0)
+			(at 66.04 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5353,7 +5081,7 @@
 			)
 		)
 		(property "Description" "Fuse, small symbol"
-			(at 45.72 21.59 0)
+			(at 66.04 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5380,7 +5108,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 29.21 26.67 0)
+		(at 27.94 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5390,7 +5118,7 @@
 		(dnp no)
 		(uuid "1524444c-3872-48e3-88b9-7adb9568db39")
 		(property "Reference" "#PWR088"
-			(at 29.21 33.02 0)
+			(at 27.94 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5401,7 +5129,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 29.21 30.734 0)
+			(at 27.94 40.894 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5411,7 +5139,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 29.21 26.67 0)
+			(at 27.94 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5422,7 +5150,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 29.21 26.67 0)
+			(at 27.94 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5433,7 +5161,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 29.21 26.67 0)
+			(at 27.94 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5457,7 +5185,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 76.2 27.94 0)
+		(at 73.66 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5467,7 +5195,7 @@
 		(dnp no)
 		(uuid "1e6493bf-5b89-457b-8946-0401e4be4d55")
 		(property "Reference" "R30"
-			(at 71.12 27.94 0)
+			(at 68.58 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5478,7 +5206,7 @@
 			)
 		)
 		(property "Value" "100kΩ"
-			(at 77.47 27.94 0)
+			(at 74.93 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5489,7 +5217,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 76.2 27.94 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5500,7 +5228,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 27.94 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5511,7 +5239,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 76.2 27.94 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5522,7 +5250,7 @@
 			)
 		)
 		(property "Manufacturer" "Generic"
-			(at 76.2 27.94 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5533,7 +5261,7 @@
 			)
 		)
 		(property "Part #" "Generic 0603 470 1% Resistor"
-			(at 76.2 27.94 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5636,88 +5364,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 49.53 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1e9d8885-7e98-4400-9842-60c1d13510e7")
-		(property "Reference" "SW3"
-			(at 49.53 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 49.53 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_CK_RS282G05A3"
-			(at 49.53 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/XKBConnection-TS_1101_CW/C318938"
-			(at 49.53 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 49.53 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "128ba536-e661-4a61-8dde-25a47430c189")
-		)
-		(pin "1"
-			(uuid "79bc8f5d-ee97-4cc3-8894-19ca1c89d222")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
-					(reference "SW3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VBUS")
-		(at 57.15 21.59 0)
+		(at 74.93 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5728,7 +5376,7 @@
 		(fields_autoplaced yes)
 		(uuid "20e36381-5839-4e5e-9f53-abb72542965c")
 		(property "Reference" "#PWR097"
-			(at 57.15 25.4 0)
+			(at 74.93 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5739,7 +5387,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 57.15 16.51 0)
+			(at 74.93 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5749,7 +5397,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 57.15 21.59 0)
+			(at 74.93 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5760,7 +5408,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 21.59 0)
+			(at 74.93 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5771,7 +5419,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 57.15 21.59 0)
+			(at 74.93 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5897,86 +5545,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 49.53 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3600afd5-7ec1-4f91-865a-0acc46ac1aeb")
-		(property "Reference" "SW2"
-			(at 49.53 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 49.53 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_CK_RS282G05A3"
-			(at 49.53 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/XKBConnection-TS_1101_CW/C318938"
-			(at 49.53 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 49.53 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ea9addb0-42ab-4623-a665-7cb1b2242885")
-		)
-		(pin "1"
-			(uuid "c35b6143-bc21-41fd-8fa1-c2bebcabf667")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
-					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 135.89 67.31 180)
 		(unit 1)
@@ -6082,7 +5650,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 76.2 20.32 0)
+		(at 73.66 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6092,7 +5660,7 @@
 		(dnp no)
 		(uuid "45f7e636-be5e-406b-a373-6b63fabba385")
 		(property "Reference" "R31"
-			(at 71.12 20.32 0)
+			(at 68.58 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6103,7 +5671,7 @@
 			)
 		)
 		(property "Value" "40kΩ"
-			(at 77.47 20.32 0)
+			(at 74.93 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6114,7 +5682,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 76.2 20.32 0)
+			(at 73.66 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6125,7 +5693,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 20.32 0)
+			(at 73.66 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6136,7 +5704,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 76.2 20.32 0)
+			(at 73.66 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6147,7 +5715,7 @@
 			)
 		)
 		(property "Manufacturer" "Generic"
-			(at 76.2 20.32 0)
+			(at 73.66 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6158,7 +5726,7 @@
 			)
 		)
 		(property "Part #" "Generic 0603 470 1% Resistor"
-			(at 76.2 20.32 0)
+			(at 73.66 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6262,7 +5830,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPDT")
-		(at 35.56 24.13 0)
+		(at 53.34 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6273,7 +5841,7 @@
 		(fields_autoplaced yes)
 		(uuid "47c1c049-fefc-46f4-b5c2-f03d06a10332")
 		(property "Reference" "SW1"
-			(at 35.56 15.24 0)
+			(at 53.34 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6283,7 +5851,7 @@
 			)
 		)
 		(property "Value" "SW_SPDT"
-			(at 35.56 17.78 0)
+			(at 53.34 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6293,7 +5861,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
-			(at 35.56 24.13 0)
+			(at 53.34 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6304,7 +5872,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/ALPSALPINE-SSSF011700/C97435"
-			(at 35.56 31.75 0)
+			(at 53.34 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6315,7 +5883,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 35.56 24.13 0)
+			(at 53.34 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6338,84 +5906,6 @@
 			(project "Micromouse_PCB"
 				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
 					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 36.83 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4e4f1e8a-3f20-41ca-a92d-b48dbb99bc0e")
-		(property "Reference" "#PWR099"
-			(at 36.83 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 33.782 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 36.83 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 36.83 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ebcd03bc-467b-45da-b409-e129f0f844fe")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
-					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -6576,8 +6066,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 36.83 67.31 0)
+		(lib_id "power:GND")
+		(at 44.45 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6585,31 +6075,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "68d3822f-0fa4-4aba-a42f-62b0cfc721af")
-		(property "Reference" "R29"
-			(at 31.75 67.31 0)
+		(uuid "664b0e38-8ca3-4906-9b67-a06580516579")
+		(property "Reference" "#PWR099"
+			(at 44.45 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "470Ω"
-			(at 38.1 67.31 0)
+		(property "Value" "GND"
+			(at 44.45 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 36.83 67.31 0)
+		(property "Footprint" ""
+			(at 44.45 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6620,7 +6109,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 67.31 0)
+			(at 44.45 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6630,30 +6119,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
-			(at 36.83 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Generic"
-			(at 36.83 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part #" "Generic 0603 470 1% Resistor"
-			(at 36.83 67.31 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 44.45 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6664,15 +6131,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "92811e4a-ba9e-4e04-983a-7c85ce9ea18f")
-		)
-		(pin "2"
-			(uuid "ebb2626c-9047-4409-82f8-bb566cfa33cd")
+			(uuid "69a5ad1d-7c8d-4b99-bf0a-b565f47a4b27")
 		)
 		(instances
 			(project "Micromouse_PCB"
 				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
-					(reference "R29")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -7350,83 +6814,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 57.15 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8ce5bb1b-68ce-4232-8a0c-af7af7be5e8a")
-		(property "Reference" "#PWR098"
-			(at 57.15 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 57.15 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 57.15 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bbf3070b-ca73-4c04-a724-0cbfbbcfdef0")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
-					(reference "#PWR098")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 134.62 24.13 0)
 		(unit 1)
@@ -7530,8 +6917,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VBUS")
-		(at 76.2 17.78 0)
+		(lib_id "Connector:TestPoint")
+		(at 44.45 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7539,30 +6926,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "952e559b-b5c7-4366-be71-4cf917a31aa0")
-		(property "Reference" "#PWR0105"
-			(at 76.2 21.59 0)
-			(hide yes)
+		(fields_autoplaced yes)
+		(uuid "935968a0-6058-4b75-a6ff-44b6b25e0d78")
+		(property "Reference" "TP1"
+			(at 46.99 69.0879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "VBUS"
-			(at 76.2 14.224 0)
+		(property "Value" "TestPoint"
+			(at 46.99 71.6279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 76.2 17.78 0)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded"
+			(at 49.53 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7573,7 +6962,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 17.78 0)
+			(at 49.53 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 44.45 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "467eec3a-4164-420d-9876-71123466df49")
+		)
+		(instances
+			(project "Micromouse_PCB"
+				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 73.66 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "952e559b-b5c7-4366-be71-4cf917a31aa0")
+		(property "Reference" "#PWR0105"
+			(at 73.66 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 73.66 57.404 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7584,7 +7050,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 76.2 17.78 0)
+			(at 73.66 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7882,109 +7348,6 @@
 			(project "Micromouse_PCB"
 				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
 					(reference "R37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 36.83 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9c18eecc-87b9-4ad7-9499-a4f6c872ae9b")
-		(property "Reference" "R28"
-			(at 31.75 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "470Ω"
-			(at 38.1 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 36.83 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 36.83 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Generic"
-			(at 36.83 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part #" "Generic 0603 470 1% Resistor"
-			(at 36.83 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4103bc6d-4e3b-4138-9856-64781fa25cac")
-		)
-		(pin "2"
-			(uuid "1c88c955-627b-43ba-9c46-a181db3e676d")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
-					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -8302,85 +7665,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 57.15 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bdd33cd8-e722-4bc4-a096-c2ed1dac6d7d")
-		(property "Reference" "#PWR0101"
-			(at 57.15 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 57.15 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 57.15 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8d590148-dce1-4dfa-91e8-b3ce0401d2b5")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
-					(reference "#PWR0101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 21.59 26.67 180)
+		(at 22.86 36.83 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8390,7 +7676,7 @@
 		(dnp no)
 		(uuid "c11b990f-9e3d-41aa-b905-919e3256581b")
 		(property "Reference" "J4"
-			(at 12.192 18.542 0)
+			(at 22.606 28.194 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8401,7 +7687,7 @@
 			)
 		)
 		(property "Value" "Power XT30UPB-M"
-			(at 12.192 21.082 0)
+			(at 22.606 30.734 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8412,7 +7698,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical"
-			(at 21.59 26.67 0)
+			(at 22.86 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8423,7 +7709,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/Changzhou_AmassElec-XT30UPBM/C428721"
-			(at 21.59 26.67 0)
+			(at 22.86 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8434,7 +7720,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 21.59 26.67 0)
+			(at 22.86 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8454,84 +7740,6 @@
 			(project "Micromouse_PCB"
 				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
 					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 36.83 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c1a053fa-5dbd-4a29-a92e-e0345f12f339")
-		(property "Reference" "#PWR0100"
-			(at 36.83 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 33.782 60.706 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 36.83 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 36.83 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "09823902-f8a0-4d98-89fe-d4929a1646fe")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
-					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -8643,84 +7851,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 57.15 29.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d23f6629-e7f5-445c-b9d3-088a808d05a7")
-		(property "Reference" "#PWR087"
-			(at 57.15 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 57.15 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 57.15 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "61be903b-cc49-4132-855e-df0a6d8f719c")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
-					(reference "#PWR087")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 151.13 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -8791,6 +7921,83 @@
 			(project "Micromouse_PCB"
 				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
 					(reference "#PWR0153")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dee8f75b-d1c6-45a4-8bde-ac8cc0775c5f")
+		(property "Reference" "#PWR098"
+			(at 38.1 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 45.974 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d3cd55c-8f00-4dcc-a59e-6bad017fc4c8")
+		)
+		(instances
+			(project "Micromouse_PCB"
+				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/15254475-5d2a-44e7-a1a0-3b0c57d423c1"
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -8953,7 +8160,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 30.48 0)
+		(at 73.66 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8963,7 +8170,7 @@
 		(dnp no)
 		(uuid "f675f4d6-84ff-4552-9566-0db705341885")
 		(property "Reference" "#PWR0104"
-			(at 76.2 36.83 0)
+			(at 73.66 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8974,7 +8181,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 34.29 0)
+			(at 73.66 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8984,7 +8191,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 30.48 0)
+			(at 73.66 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8995,7 +8202,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 30.48 0)
+			(at 73.66 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9006,7 +8213,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 30.48 0)
+			(at 73.66 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9107,7 +8314,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SMAJ15A")
-		(at 50.8 25.4 270)
+		(at 38.1 38.1 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9117,7 +8324,7 @@
 		(dnp no)
 		(uuid "faf8c636-c09f-408b-b5d6-c7a0126d7ea0")
 		(property "Reference" "D15"
-			(at 53.34 24.1299 90)
+			(at 40.64 36.8299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9128,7 +8335,7 @@
 			)
 		)
 		(property "Value" "SMAJ15A"
-			(at 53.34 26.6699 90)
+			(at 40.64 39.3699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9139,7 +8346,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 45.72 25.4 0)
+			(at 33.02 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9150,7 +8357,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
-			(at 50.8 24.13 0)
+			(at 38.1 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9161,7 +8368,7 @@
 			)
 		)
 		(property "Description" "400W unidirectional Transient Voltage Suppressor, 15.0Vr, SMA(DO-214AC)"
-			(at 50.8 25.4 0)
+			(at 38.1 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9172,7 +8379,7 @@
 			)
 		)
 		(property "Field5" "V(rwm) = 15V, V(br) = 16,7V, V(c)  = 24.4V"
-			(at 51.308 36.576 90)
+			(at 38.354 50.292 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

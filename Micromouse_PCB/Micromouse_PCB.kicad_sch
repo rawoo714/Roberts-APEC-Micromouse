@@ -273,7 +273,7 @@
 		(uuid "189789a0-a07c-4d0e-ba05-485acb6a1900")
 	)
 	(junction
-		(at 40.64 25.4)
+		(at 41.91 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8914d171-33c3-42d6-b3c4-f465ad3df4e6")
@@ -1281,16 +1281,6 @@
 		)
 		(uuid "01ae622b-e179-4c6c-a47a-d19af59214c8")
 	)
-	(wire
-		(pts
-			(xy 40.64 25.4) (xy 165.1 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01d9d935-2e66-4714-8d0d-04c468236460")
-	)
 	(bus
 		(pts
 			(xy 187.96 46.99) (xy 187.96 50.8)
@@ -1460,6 +1450,16 @@
 			(type default)
 		)
 		(uuid "19a5c9bf-e012-4043-9658-5c4d307aaf59")
+	)
+	(wire
+		(pts
+			(xy 41.91 40.64) (xy 41.91 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1de476b3-7f4c-4667-af3f-55da879db26f")
 	)
 	(bus
 		(pts
@@ -1673,7 +1673,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 46.99) (xy 45.72 46.99)
+			(xy 41.91 40.64) (xy 49.53 40.64)
 		)
 		(stroke
 			(width 0)
@@ -1683,7 +1683,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 36.83) (xy 81.28 36.83)
+			(xy 76.2 30.48) (xy 85.09 30.48)
 		)
 		(stroke
 			(width 0)
@@ -1803,17 +1803,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 31.75) (xy 40.64 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e37eb16-0e68-437a-bec2-63c9cd5b8bf9")
-	)
-	(wire
-		(pts
-			(xy 72.39 46.99) (xy 90.17 46.99)
+			(xy 76.2 40.64) (xy 93.98 40.64)
 		)
 		(stroke
 			(width 0)
@@ -1830,16 +1820,6 @@
 			(type default)
 		)
 		(uuid "40a94299-3d10-43ee-ab8d-b76ea5ee47f8")
-	)
-	(wire
-		(pts
-			(xy 40.64 31.75) (xy 40.64 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "416f2ee9-fb60-4ec6-a5fa-cef68486ae93")
 	)
 	(bus
 		(pts
@@ -2190,16 +2170,6 @@
 			(type default)
 		)
 		(uuid "6daf59f5-38b5-4b39-ba4e-8812a6a4ede0")
-	)
-	(wire
-		(pts
-			(xy 165.1 31.75) (xy 165.1 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6dc81ed8-06bc-4496-8a2a-0db6b3492e29")
 	)
 	(bus
 		(pts
@@ -2723,16 +2693,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 31.75) (xy 165.1 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad26416f-13b0-429f-a3b9-a566d13cb283")
-	)
-	(wire
-		(pts
 			(xy 152.4 60.96) (xy 147.32 60.96)
 		)
 		(stroke
@@ -3033,7 +2993,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 31.75) (xy 72.39 31.75)
+			(xy 81.28 25.4) (xy 76.2 25.4)
 		)
 		(stroke
 			(width 0)
@@ -3053,7 +3013,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 41.91) (xy 85.09 41.91)
+			(xy 76.2 35.56) (xy 88.9 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3063,7 +3023,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 25.4) (xy 40.64 25.4)
+			(xy 34.29 25.4) (xy 49.53 25.4)
 		)
 		(stroke
 			(width 0)
@@ -4357,7 +4317,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 40.64 25.4 0)
+		(at 41.91 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4368,7 +4328,7 @@
 		(fields_autoplaced yes)
 		(uuid "1642db95-1cb4-4321-9743-88f55f8d7211")
 		(property "Reference" "#PWR0124"
-			(at 40.64 29.21 0)
+			(at 41.91 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4379,7 +4339,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 40.64 20.32 0)
+			(at 41.91 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4389,7 +4349,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 40.64 25.4 0)
+			(at 41.91 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4400,7 +4360,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 25.4 0)
+			(at 41.91 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4411,7 +4371,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 40.64 25.4 0)
+			(at 41.91 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4745,7 +4705,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 81.28 36.83 0)
+		(at 85.09 30.48 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4756,7 +4716,7 @@
 		(dnp no)
 		(uuid "5313ee32-696a-415f-be8a-0a1ae864fceb")
 		(property "Reference" "#PWR0180"
-			(at 81.28 40.64 0)
+			(at 85.09 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4767,7 +4727,7 @@
 			)
 		)
 		(property "Value" "+6V"
-			(at 81.28 33.02 0)
+			(at 85.09 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4777,7 +4737,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 36.83 0)
+			(at 85.09 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4788,7 +4748,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 36.83 0)
+			(at 85.09 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4799,7 +4759,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 81.28 36.83 0)
+			(at 85.09 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4823,7 +4783,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 77.47 31.75 0)
+		(at 81.28 25.4 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4834,7 +4794,7 @@
 		(dnp no)
 		(uuid "56065b62-62e3-47bb-ac60-20ef7940a833")
 		(property "Reference" "#PWR0179"
-			(at 77.47 35.56 0)
+			(at 81.28 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4845,7 +4805,7 @@
 			)
 		)
 		(property "Value" "+7.4V"
-			(at 77.47 27.94 0)
+			(at 81.28 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4855,7 +4815,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 31.75 0)
+			(at 81.28 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4866,7 +4826,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 31.75 0)
+			(at 81.28 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4877,7 +4837,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 77.47 31.75 0)
+			(at 81.28 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5056,7 +5016,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 40.64 46.99 0)
+		(at 41.91 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5067,7 +5027,7 @@
 		(fields_autoplaced yes)
 		(uuid "8709814c-a797-466e-81b8-d163b0d35c36")
 		(property "Reference" "#PWR0123"
-			(at 40.64 53.34 0)
+			(at 41.91 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5078,7 +5038,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 40.64 52.07 0)
+			(at 41.91 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5088,7 +5048,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 40.64 46.99 0)
+			(at 41.91 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5099,7 +5059,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 46.99 0)
+			(at 41.91 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5110,7 +5070,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 40.64 46.99 0)
+			(at 41.91 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5290,7 +5250,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 85.09 41.91 0)
+		(at 88.9 35.56 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5301,7 +5261,7 @@
 		(dnp no)
 		(uuid "be94e692-493f-4375-a44f-ea4bdae1d402")
 		(property "Reference" "#PWR0126"
-			(at 85.09 45.72 0)
+			(at 88.9 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5312,7 +5272,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 85.09 38.1 0)
+			(at 88.9 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5322,7 +5282,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 41.91 0)
+			(at 88.9 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5333,7 +5293,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 41.91 0)
+			(at 88.9 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5344,7 +5304,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 85.09 41.91 0)
+			(at 88.9 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5446,7 +5406,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 90.17 46.99 0)
+		(at 93.98 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5456,7 +5416,7 @@
 		(dnp no)
 		(uuid "e69b723b-4d05-4def-ac36-fd063dc1fa8c")
 		(property "Reference" "#PWR0130"
-			(at 90.17 50.8 0)
+			(at 93.98 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5467,7 +5427,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 90.17 43.18 0)
+			(at 93.98 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5477,7 +5437,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 46.99 0)
+			(at 93.98 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5488,7 +5448,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 46.99 0)
+			(at 93.98 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5499,7 +5459,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 90.17 46.99 0)
+			(at 93.98 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5522,7 +5482,7 @@
 		)
 	)
 	(sheet
-		(at 45.72 29.21)
+		(at 49.53 22.86)
 		(size 26.67 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5538,7 +5498,7 @@
 		)
 		(uuid "12548135-7ca8-492b-86e5-9448cb1395da")
 		(property "Sheetname" "PDN"
-			(at 45.72 28.4984 0)
+			(at 49.53 22.1484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5549,7 +5509,7 @@
 			)
 		)
 		(property "Sheetfile" "PDN.kicad_sch"
-			(at 45.72 50.1146 0)
+			(at 49.53 43.7646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5560,7 +5520,7 @@
 			)
 		)
 		(pin "GND" input
-			(at 45.72 46.99 180)
+			(at 49.53 40.64 180)
 			(uuid "ca643097-c4ce-467d-9f9a-0364a9ce9e4a")
 			(effects
 				(font
@@ -5570,7 +5530,7 @@
 			)
 		)
 		(pin "3V3" output
-			(at 72.39 46.99 0)
+			(at 76.2 40.64 0)
 			(uuid "ed37b123-0c53-416c-be65-78fd9436bc2b")
 			(effects
 				(font
@@ -5580,7 +5540,7 @@
 			)
 		)
 		(pin "5V" output
-			(at 72.39 41.91 0)
+			(at 76.2 35.56 0)
 			(uuid "a5fd2f16-42d1-460d-94cd-486dff1cb114")
 			(effects
 				(font
@@ -5590,7 +5550,7 @@
 			)
 		)
 		(pin "VBUS" input
-			(at 45.72 31.75 180)
+			(at 49.53 25.4 180)
 			(uuid "395c1930-20dc-4e96-9efd-bf959187eb23")
 			(effects
 				(font
@@ -5600,7 +5560,7 @@
 			)
 		)
 		(pin "6V" output
-			(at 72.39 36.83 0)
+			(at 76.2 30.48 0)
 			(uuid "ba5de9dd-2245-4b84-8f81-b17acbf04f84")
 			(effects
 				(font
@@ -5610,7 +5570,7 @@
 			)
 		)
 		(pin "7V4" output
-			(at 72.39 31.75 0)
+			(at 76.2 25.4 0)
 			(uuid "f0e7633d-c5a5-4d94-ac2a-514309e59db9")
 			(effects
 				(font

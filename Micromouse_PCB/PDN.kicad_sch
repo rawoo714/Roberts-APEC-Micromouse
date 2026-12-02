@@ -3866,6 +3866,107 @@
 		)
 	)
 	(symbol
+		(lib_id "Regulator_Switching:TPS54560BDDA")
+		(at 148.59 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a22e64fc-c3ac-452b-bf92-7be1452ef01f")
+		(property "Reference" "U9"
+			(at 148.59 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS54560BDDA"
+			(at 148.59 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:Texas_R-PDSO-G8_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias"
+			(at 148.59 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps54560b.pdf"
+			(at 148.59 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "5A, Step Down DC-DC Converter, 4.5-60V Input Voltage, Texas R-PDSO-G8"
+			(at 148.59 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "7096b53f-47d5-4fcd-bb63-3ef599e77d4c")
+		)
+		(pin "9"
+			(uuid "0a9309c1-70ad-4727-8fc8-8e894ada9f82")
+		)
+		(pin "1"
+			(uuid "64497ba3-fa53-4923-8900-41e3830a3ccc")
+		)
+		(pin "4"
+			(uuid "fde3f22c-b5a4-4407-909b-ce4f21fb370b")
+		)
+		(pin "5"
+			(uuid "24c76c09-86b6-481c-8dc1-ff09c34505cf")
+		)
+		(pin "6"
+			(uuid "be1f7fcf-33ca-481a-9796-0a0eaff6d2ea")
+		)
+		(pin "7"
+			(uuid "258ff76b-cb1f-4d7f-bbf8-276d6b0d27e5")
+		)
+		(pin "3"
+			(uuid "f60c124f-7898-4932-9e6b-3abbce5c6ebb")
+		)
+		(pin "2"
+			(uuid "44d7448d-0e14-427f-9c45-3110a6d67476")
+		)
+		(instances
+			(project "Micromouse_PCB"
+				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/12548135-7ca8-492b-86e5-9448cb1395da"
+					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Regulator_Linear:NCP1117-1.5_TO252")
 		(at 148.59 107.95 0)
 		(unit 1)

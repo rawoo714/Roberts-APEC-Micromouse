@@ -1291,16 +1291,6 @@
 		)
 		(uuid "025c5a71-de17-44b2-9e23-f919b22973a2")
 	)
-	(wire
-		(pts
-			(xy 190.5 39.37) (xy 194.31 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05275cd2-eab1-4650-997f-d5698782ea2d")
-	)
 	(bus
 		(pts
 			(xy 219.71 93.98) (xy 219.71 96.52)
@@ -2273,6 +2263,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 31.75) (xy 194.31 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79c4b8ad-ab44-45d3-8806-4aea346278c7")
+	)
+	(wire
+		(pts
 			(xy 222.25 91.44) (xy 227.33 91.44)
 		)
 		(stroke
@@ -2910,6 +2910,16 @@
 			(type default)
 		)
 		(uuid "c47b8308-c834-4030-9128-16f7a2e9ca39")
+	)
+	(wire
+		(pts
+			(xy 189.23 27.94) (xy 194.31 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4a5e173-2d9a-4778-bd09-a570ad4df425")
 	)
 	(wire
 		(pts
@@ -4804,7 +4814,7 @@
 				)
 			)
 		)
-		(property "Value" "+7.4V"
+		(property "Value" "+7V4"
 			(at 81.28 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5009,6 +5019,162 @@
 			(project "Micromouse_PCB"
 				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81"
 					(reference "#PWR0132")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 189.23 27.94 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6c898176-b7c3-4d5f-8680-15920752c33a")
+		(property "Reference" "#PWR0200"
+			(at 189.23 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+7V4"
+			(at 189.23 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 189.23 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b705436e-2456-43ba-8b8d-140519cff944")
+		)
+		(instances
+			(project "Micromouse_PCB"
+				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81"
+					(reference "#PWR0200")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 182.88 31.75 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "769d3fef-7d47-44fe-9cc4-5eb98eaaaadd")
+		(property "Reference" "#PWR0201"
+			(at 182.88 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+6V"
+			(at 182.88 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 182.88 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea5aa2c9-005f-41a2-b71e-bb230f53bc5c")
+		)
+		(instances
+			(project "Micromouse_PCB"
+				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81"
+					(reference "#PWR0201")
 					(unit 1)
 				)
 			)
@@ -5714,8 +5880,8 @@
 		)
 	)
 	(sheet
-		(at 194.31 29.21)
-		(size 30.48 31.75)
+		(at 194.31 25.4)
+		(size 30.48 35.56)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -5730,7 +5896,7 @@
 		)
 		(uuid "331c13d6-1eca-4c6d-9f54-5ae7f7b7b669")
 		(property "Sheetname" "Motor_Driver"
-			(at 194.31 28.4984 0)
+			(at 194.31 24.6884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5831,9 +5997,9 @@
 				(justify right)
 			)
 		)
-		(pin "VBUS" input
-			(at 194.31 31.75 180)
-			(uuid "42b95d06-1c9d-4207-b19b-b90eb32b59c3")
+		(pin "GND" input
+			(at 194.31 58.42 180)
+			(uuid "75a856a4-4e0a-4709-976a-7fa4014c7fd2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5841,9 +6007,19 @@
 				(justify left)
 			)
 		)
-		(pin "GND" input
-			(at 194.31 58.42 180)
-			(uuid "75a856a4-4e0a-4709-976a-7fa4014c7fd2")
+		(pin "+7V4" input
+			(at 194.31 27.94 180)
+			(uuid "50dc5c99-a924-4703-b660-87019a3ee38b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+6V" input
+			(at 194.31 31.75 180)
+			(uuid "90e187e1-6c18-4bb3-b159-afb03100c7ea")
 			(effects
 				(font
 					(size 1.27 1.27)

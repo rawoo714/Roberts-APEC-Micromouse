@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 3.0,
-          "height": 5.0,
-          "width": 5.0
+          "drill": 2.0,
+          "height": 3.8,
+          "width": 3.8
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -631,12 +631,42 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Part #",
+          "name": "Part #",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Field5",
+          "name": "Field5",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -689,7 +719,7 @@
         "uuid": "9f13efa1-6bd5-4a7e-a4ab-2916a4570f81"
       }
     ],
-    "used_designators": "#PWR4,#PWR8,#PWR15,#PWR37,#PWR56,#PWR67,#PWR70-75,#PWR81-84,#PWR87,#PWR98-101,#PWR173-201,C7-14,C21-31,D16,J1-2,Q14-17,R9,R17-18,R22-23,R28-29,R41,TP1,U4-5,U9-15",
+    "used_designators": "#PWR4,#PWR8,#PWR15,#PWR37-40,#PWR45-49,#PWR56,#PWR67,#PWR70-75,#PWR81-84,#PWR87,#PWR98-101,#PWR173-201,C7-14,C21-31,D15-16,H1,J1-2,J7-10,Q14-17,R9,R17-18,R22-23,R28-29,R41,TP1,U4-5,U9-15",
     "variants": []
   },
   "sheets": [
@@ -719,7 +749,7 @@
     ],
     [
       "d78dffc2-9caa-4b7e-b2a0-665d10927b1b",
-      "STM32F105RCT6"
+      "STM32WB55CCU"
     ],
     [
       "15254475-5d2a-44e7-a1a0-3b0c57d423c1",
@@ -738,12 +768,8 @@
       "One_Emitter_Receiver4"
     ],
     [
-      "689b220a-beb1-4e59-bc4a-bdd2918b0db4",
-      "One_Emitter_Receiver5"
-    ],
-    [
-      "06cac956-eb73-4137-9655-52164f79b17c",
-      "One_Emitter_Receiver6"
+      "3e6ba48d-865d-4721-8f9c-01709d0911e0",
+      "Fan_driver"
     ],
     [
       "78a29e64-87f7-4c4d-98b2-2d85ab6f3aa5",

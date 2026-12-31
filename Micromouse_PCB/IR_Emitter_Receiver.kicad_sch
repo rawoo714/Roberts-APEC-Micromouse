@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "e4f906d1-2e25-4c89-bf06-114d073a7daf")
-	(paper "A4")
+	(paper "A5")
 	(lib_symbols
 		(symbol "power:+5V"
 			(power global)
@@ -262,7 +262,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 55.88) (xy 153.67 55.88)
+			(xy 66.04 96.52) (xy 63.5 96.52)
 		)
 		(stroke
 			(width 0)
@@ -282,16 +282,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 102.87) (xy 107.95 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "153526bc-bab1-4dbc-93a1-254c459761ec")
-	)
-	(wire
-		(pts
 			(xy 22.86 38.1) (xy 20.32 38.1)
 		)
 		(stroke
@@ -299,16 +289,6 @@
 			(type default)
 		)
 		(uuid "1b733cbb-7c6a-4491-9bc5-c002686848b4")
-	)
-	(wire
-		(pts
-			(xy 135.89 88.9) (xy 134.62 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e2f048c-fbb9-4015-8243-e4860c97c427")
 	)
 	(wire
 		(pts
@@ -332,7 +312,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 41.91) (xy 200.66 41.91)
+			(xy 109.22 82.55) (xy 110.49 82.55)
 		)
 		(stroke
 			(width 0)
@@ -362,7 +342,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 27.94) (xy 153.67 27.94)
+			(xy 66.04 68.58) (xy 63.5 68.58)
 		)
 		(stroke
 			(width 0)
@@ -392,26 +372,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 74.93) (xy 152.4 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e4a442a-25e7-4f70-8ec1-e2986b815457")
-	)
-	(wire
-		(pts
-			(xy 153.67 88.9) (xy 154.94 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e8e0fc6-2a96-47e6-a739-3291fa0becf8")
-	)
-	(wire
-		(pts
 			(xy 109.22 41.91) (xy 110.49 41.91)
 		)
 		(stroke
@@ -432,7 +392,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 59.69) (xy 269.24 59.69)
+			(xy 179.07 60.96) (xy 182.88 60.96)
 		)
 		(stroke
 			(width 0)
@@ -452,7 +412,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 41.91) (xy 224.79 41.91)
+			(xy 135.89 82.55) (xy 134.62 82.55)
 		)
 		(stroke
 			(width 0)
@@ -472,7 +432,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 46.99) (xy 269.24 46.99)
+			(xy 179.07 48.26) (xy 182.88 48.26)
 		)
 		(stroke
 			(width 0)
@@ -482,7 +442,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 55.88) (xy 198.12 55.88)
+			(xy 110.49 96.52) (xy 107.95 96.52)
 		)
 		(stroke
 			(width 0)
@@ -492,7 +452,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 41.91) (xy 180.34 41.91)
+			(xy 91.44 82.55) (xy 90.17 82.55)
 		)
 		(stroke
 			(width 0)
@@ -502,7 +462,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 31.75) (xy 156.21 31.75)
+			(xy 58.42 72.39) (xy 66.04 72.39)
 		)
 		(stroke
 			(width 0)
@@ -519,16 +479,6 @@
 			(type default)
 		)
 		(uuid "a26d8735-7aeb-4141-99a9-85fff84f82cd")
-	)
-	(wire
-		(pts
-			(xy 110.49 74.93) (xy 107.95 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a495f041-455e-492e-84a4-22ea463d86d9")
 	)
 	(wire
 		(pts
@@ -552,16 +502,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 78.74) (xy 110.49 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af41bab9-bf38-4f8f-818f-e2b83b589985")
-	)
-	(wire
-		(pts
 			(xy 66.04 27.94) (xy 63.5 27.94)
 		)
 		(stroke
@@ -572,17 +512,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 78.74) (xy 154.94 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb7851c0-2620-4779-9abd-b3e51d95e5e0")
-	)
-	(wire
-		(pts
-			(xy 265.43 40.64) (xy 269.24 40.64)
+			(xy 179.07 41.91) (xy 182.88 41.91)
 		)
 		(stroke
 			(width 0)
@@ -612,17 +542,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 102.87) (xy 152.4 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cde4a881-e9cb-4dc5-88fa-8f7bc60152a7")
-	)
-	(wire
-		(pts
-			(xy 200.66 27.94) (xy 198.12 27.94)
+			(xy 110.49 68.58) (xy 107.95 68.58)
 		)
 		(stroke
 			(width 0)
@@ -632,7 +552,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 72.39) (xy 269.24 72.39)
+			(xy 179.07 73.66) (xy 182.88 73.66)
 		)
 		(stroke
 			(width 0)
@@ -642,7 +562,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 66.04) (xy 269.24 66.04)
+			(xy 179.07 67.31) (xy 182.88 67.31)
 		)
 		(stroke
 			(width 0)
@@ -652,33 +572,13 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 88.9) (xy 110.49 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7ea05fb-45e5-4399-af61-9076bf751725")
-	)
-	(wire
-		(pts
-			(xy 193.04 31.75) (xy 200.66 31.75)
+			(xy 102.87 72.39) (xy 110.49 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "eff5f45b-f598-44ef-a165-59844714a772")
-	)
-	(wire
-		(pts
-			(xy 180.34 88.9) (xy 179.07 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1199574-f47f-4f22-810b-58a55f1c1526")
 	)
 	(wire
 		(pts
@@ -692,7 +592,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 41.91) (xy 156.21 41.91)
+			(xy 64.77 82.55) (xy 66.04 82.55)
 		)
 		(stroke
 			(width 0)
@@ -702,7 +602,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 53.34) (xy 269.24 53.34)
+			(xy 179.07 54.61) (xy 182.88 54.61)
 		)
 		(stroke
 			(width 0)
@@ -711,7 +611,7 @@
 		(uuid "f5fa8d4f-9a03-4602-8a72-1c324d2f2957")
 	)
 	(label "RECEIV2"
-		(at 265.43 46.99 180)
+		(at 179.07 48.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -741,7 +641,7 @@
 		(uuid "1cb42b78-5081-4fd5-9dd2-55897ce0f509")
 	)
 	(label "RECEIV4"
-		(at 265.43 59.69 180)
+		(at 179.07 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -751,7 +651,7 @@
 		(uuid "3870cda1-da9c-407c-8672-fb22499d8177")
 	)
 	(label "EMIT4"
-		(at 199.39 41.91 180)
+		(at 109.22 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -791,7 +691,7 @@
 		(uuid "556c5608-f5b7-49b8-a32f-22626af158ba")
 	)
 	(label "RECEIV1"
-		(at 265.43 40.64 180)
+		(at 179.07 41.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -801,7 +701,7 @@
 		(uuid "8641ed0f-4c74-4e3e-b61d-785d60d05287")
 	)
 	(label "EMIT3"
-		(at 154.94 41.91 180)
+		(at 64.77 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -810,18 +710,8 @@
 		)
 		(uuid "a3f69b37-84be-488b-9582-386483ff9609")
 	)
-	(label "RECEIV6"
-		(at 180.34 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a73cdd83-91d9-4790-ae07-cc6b4f5b603e")
-	)
 	(label "RECEIV3"
-		(at 181.61 41.91 0)
+		(at 91.44 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -831,7 +721,7 @@
 		(uuid "ab800eb6-dfe6-4e35-82d5-00ce1cdc078f")
 	)
 	(label "RECEIV5"
-		(at 265.43 66.04 180)
+		(at 179.07 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -851,7 +741,7 @@
 		(uuid "b1c89907-f3e9-4898-9f10-f5a19a5e2ac8")
 	)
 	(label "RECEIV6"
-		(at 265.43 72.39 180)
+		(at 179.07 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -861,7 +751,7 @@
 		(uuid "b437e79f-f65f-4273-8bb5-c3d05cfdf57e")
 	)
 	(label "RECEIV3"
-		(at 265.43 53.34 180)
+		(at 179.07 54.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -869,16 +759,6 @@
 			(justify right bottom)
 		)
 		(uuid "bcfc6d32-88f1-4c25-8297-831a2af84cb3")
-	)
-	(label "EMIT6"
-		(at 153.67 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bdd14fc8-b7fd-45b0-bf82-fcc1f443b946")
 	)
 	(label "EMIT1"
 		(at 64.77 41.91 180)
@@ -891,16 +771,6 @@
 		(uuid "beac231f-3c33-4f56-8570-cda906de2427")
 	)
 	(label "EMIT5"
-		(at 109.22 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bfc58ec3-0121-4816-a1ce-884fb07c5feb")
-	)
-	(label "EMIT5"
 		(at 22.86 63.5 0)
 		(effects
 			(font
@@ -909,16 +779,6 @@
 			(justify left bottom)
 		)
 		(uuid "c177d622-1e43-4644-81f3-2ebc5d89cbc8")
-	)
-	(label "RECEIV5"
-		(at 135.89 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ce049ea2-ed55-4a85-a633-b9fde19ba76b")
 	)
 	(label "EMIT2"
 		(at 22.86 44.45 0)
@@ -931,7 +791,7 @@
 		(uuid "db64c9ec-f093-4366-be30-904d51521bac")
 	)
 	(label "RECEIV4"
-		(at 226.06 41.91 0)
+		(at 135.89 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -963,7 +823,7 @@
 	)
 	(hierarchical_label "RECEIV2"
 		(shape output)
-		(at 269.24 46.99 0)
+		(at 182.88 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -985,7 +845,7 @@
 	)
 	(hierarchical_label "RECEIV3"
 		(shape output)
-		(at 269.24 53.34 0)
+		(at 182.88 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1007,7 +867,7 @@
 	)
 	(hierarchical_label "RECEIV5"
 		(shape output)
-		(at 269.24 66.04 0)
+		(at 182.88 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1040,7 +900,7 @@
 	)
 	(hierarchical_label "RECEIV4"
 		(shape output)
-		(at 269.24 59.69 0)
+		(at 182.88 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1051,7 +911,7 @@
 	)
 	(hierarchical_label "RECEIV6"
 		(shape output)
-		(at 269.24 72.39 0)
+		(at 182.88 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1106,7 +966,7 @@
 	)
 	(hierarchical_label "RECEIV1"
 		(shape output)
-		(at 269.24 40.64 0)
+		(at 182.88 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1195,7 +1055,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 153.67 27.94 0)
+		(at 63.5 68.58 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1206,7 +1066,7 @@
 		(dnp no)
 		(uuid "203baeea-6583-429c-8d8e-854cf5ca541e")
 		(property "Reference" "#PWR034"
-			(at 153.67 31.75 0)
+			(at 63.5 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1217,7 +1077,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 150.622 26.162 0)
+			(at 60.452 66.802 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1227,7 +1087,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 27.94 0)
+			(at 63.5 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1238,7 +1098,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 27.94 0)
+			(at 63.5 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1249,7 +1109,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 153.67 27.94 0)
+			(at 63.5 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1273,7 +1133,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 198.12 27.94 0)
+		(at 107.95 68.58 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1284,7 +1144,7 @@
 		(dnp no)
 		(uuid "3f155cce-eeae-48c0-82fb-efe3d84d23e5")
 		(property "Reference" "#PWR062"
-			(at 198.12 31.75 0)
+			(at 107.95 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1295,7 +1155,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 195.072 26.162 0)
+			(at 104.902 66.802 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1305,7 +1165,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.12 27.94 0)
+			(at 107.95 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1316,7 +1176,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 27.94 0)
+			(at 107.95 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1327,7 +1187,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 198.12 27.94 0)
+			(at 107.95 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1350,87 +1210,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 152.4 102.87 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "42a45110-d273-43e9-814f-79ddc2b611af")
-		(property "Reference" "#PWR0158"
-			(at 152.4 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 152.4 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 152.4 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 152.4 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "46ae1057-b69d-460d-bbb0-58aba66cb739")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/3427be82-3e47-4ebd-9c5b-14c03144c156"
-					(reference "#PWR0158")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
-		(at 193.04 31.75 0)
+		(at 102.87 72.39 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1441,7 +1222,7 @@
 		(dnp no)
 		(uuid "4944da20-b24b-4c36-a7f4-c13fc26ef767")
 		(property "Reference" "#PWR036"
-			(at 193.04 35.56 0)
+			(at 102.87 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1452,7 +1233,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 189.484 30.226 0)
+			(at 99.314 70.866 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1462,7 +1243,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 31.75 0)
+			(at 102.87 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1473,7 +1254,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 31.75 0)
+			(at 102.87 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1484,7 +1265,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 193.04 31.75 0)
+			(at 102.87 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1501,84 +1282,6 @@
 			(project "Micromouse_PCB"
 				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/3427be82-3e47-4ebd-9c5b-14c03144c156"
 					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 107.95 74.93 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4b6ce73a-9e22-46f9-b575-d36003c3db10")
-		(property "Reference" "#PWR0151"
-			(at 107.95 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 104.902 73.152 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 107.95 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 107.95 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 107.95 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cd76f9c9-cb0d-4d43-8b83-e69bbbdc13b7")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/3427be82-3e47-4ebd-9c5b-14c03144c156"
-					(reference "#PWR0151")
 					(unit 1)
 				)
 			)
@@ -1743,85 +1446,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 107.95 102.87 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7ae62b25-071f-4005-b6ef-4d4aae81d68e")
-		(property "Reference" "#PWR0155"
-			(at 107.95 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 107.95 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 107.95 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 107.95 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 107.95 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cd620bc2-3a89-4e26-989f-3c3356011d7b")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/3427be82-3e47-4ebd-9c5b-14c03144c156"
-					(reference "#PWR0155")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 22.86 31.75 0)
 		(unit 1)
@@ -1900,7 +1524,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 198.12 55.88 0)
+		(at 107.95 96.52 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1912,7 +1536,7 @@
 		(fields_autoplaced yes)
 		(uuid "8f7bfcb1-42bd-4f4e-832f-238ebca15a65")
 		(property "Reference" "#PWR063"
-			(at 198.12 62.23 0)
+			(at 107.95 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1923,7 +1547,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 198.12 60.96 0)
+			(at 107.95 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1933,7 +1557,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.12 55.88 0)
+			(at 107.95 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1944,7 +1568,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 55.88 0)
+			(at 107.95 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1955,7 +1579,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 198.12 55.88 0)
+			(at 107.95 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2050,84 +1674,6 @@
 			(project "Micromouse_PCB"
 				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/3427be82-3e47-4ebd-9c5b-14c03144c156"
 					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 152.4 74.93 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9e1e1871-a82d-4296-8178-6e3959c6e74f")
-		(property "Reference" "#PWR0157"
-			(at 152.4 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 149.352 73.152 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 152.4 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 152.4 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7125bdcf-baa7-4c90-85c0-f04c0baf5a3b")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/3427be82-3e47-4ebd-9c5b-14c03144c156"
-					(reference "#PWR0157")
 					(unit 1)
 				)
 			)
@@ -2369,7 +1915,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 148.59 31.75 0)
+		(at 58.42 72.39 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2380,7 +1926,7 @@
 		(dnp no)
 		(uuid "c0c91ab2-c25b-415f-96a1-f876d4fe2b17")
 		(property "Reference" "#PWR033"
-			(at 148.59 35.56 0)
+			(at 58.42 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2391,7 +1937,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 145.034 30.226 0)
+			(at 54.864 70.866 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2401,7 +1947,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 148.59 31.75 0)
+			(at 58.42 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2412,7 +1958,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 31.75 0)
+			(at 58.42 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2423,7 +1969,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 148.59 31.75 0)
+			(at 58.42 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2440,162 +1986,6 @@
 			(project "Micromouse_PCB"
 				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/3427be82-3e47-4ebd-9c5b-14c03144c156"
 					(reference "#PWR033")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 147.32 78.74 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c6e7b6c3-72d6-4716-914f-9c342afae792")
-		(property "Reference" "#PWR0156"
-			(at 147.32 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 143.764 77.216 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 147.32 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 147.32 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "da99dd5c-d5a8-4752-982e-f755a673ea46")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/3427be82-3e47-4ebd-9c5b-14c03144c156"
-					(reference "#PWR0156")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 102.87 78.74 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f701008f-c6b6-4e0a-b0f3-ee90bdb49876")
-		(property "Reference" "#PWR0150"
-			(at 102.87 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 99.314 77.216 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 102.87 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 102.87 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "714f0ef5-6c0b-4b44-88e7-f18cc5baa660")
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/3427be82-3e47-4ebd-9c5b-14c03144c156"
-					(reference "#PWR0150")
 					(unit 1)
 				)
 			)
@@ -2680,7 +2070,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 153.67 55.88 0)
+		(at 63.5 96.52 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2692,7 +2082,7 @@
 		(fields_autoplaced yes)
 		(uuid "fac4311f-1e60-42c1-b7d0-9c85acb93a8a")
 		(property "Reference" "#PWR035"
-			(at 153.67 62.23 0)
+			(at 63.5 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2703,7 +2093,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 153.67 60.96 0)
+			(at 63.5 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2713,7 +2103,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 55.88 0)
+			(at 63.5 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2724,7 +2114,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 55.88 0)
+			(at 63.5 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2735,7 +2125,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 153.67 55.88 0)
+			(at 63.5 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2758,7 +2148,7 @@
 		)
 	)
 	(sheet
-		(at 156.21 25.4)
+		(at 66.04 66.04)
 		(size 24.13 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2774,7 +2164,7 @@
 		)
 		(uuid "029422b1-26a4-48b7-892e-017f2d23f752")
 		(property "Sheetname" "One_Emitter_Receiver3"
-			(at 156.21 24.6884 0)
+			(at 66.04 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2785,7 +2175,7 @@
 			)
 		)
 		(property "Sheetfile" "One_Emitter_Receiver.kicad_sch"
-			(at 156.21 59.0046 0)
+			(at 66.04 99.6446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2796,7 +2186,7 @@
 			)
 		)
 		(pin "RECEIV" output
-			(at 180.34 41.91 0)
+			(at 90.17 82.55 0)
 			(uuid "361f0f30-1753-4638-808a-fc68d790dc35")
 			(effects
 				(font
@@ -2806,7 +2196,7 @@
 			)
 		)
 		(pin "GND" input
-			(at 156.21 55.88 180)
+			(at 66.04 96.52 180)
 			(uuid "9ad9db09-9f9d-41a2-91ab-c5d1b7f93e7d")
 			(effects
 				(font
@@ -2816,7 +2206,7 @@
 			)
 		)
 		(pin "3V3" input
-			(at 156.21 31.75 180)
+			(at 66.04 72.39 180)
 			(uuid "304d1e9f-9758-4288-9139-769cb3646022")
 			(effects
 				(font
@@ -2826,7 +2216,7 @@
 			)
 		)
 		(pin "EMIT" input
-			(at 156.21 41.91 180)
+			(at 66.04 82.55 180)
 			(uuid "5ba048db-eb9a-47bb-858b-2c94aeafad79")
 			(effects
 				(font
@@ -2836,7 +2226,7 @@
 			)
 		)
 		(pin "5V" input
-			(at 156.21 27.94 180)
+			(at 66.04 68.58 180)
 			(uuid "0a56fd4b-60c7-4d21-8bc6-cb569fbfc63a")
 			(effects
 				(font
@@ -2849,102 +2239,6 @@
 			(project "Micromouse_PCB"
 				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/3427be82-3e47-4ebd-9c5b-14c03144c156"
 					(page "10")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 154.94 72.39)
-		(size 24.13 33.02)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "06cac956-eb73-4137-9655-52164f79b17c")
-		(property "Sheetname" "One_Emitter_Receiver6"
-			(at 154.94 71.6784 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "One_Emitter_Receiver.kicad_sch"
-			(at 154.94 105.9946 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "RECEIV" output
-			(at 179.07 88.9 0)
-			(uuid "9987ce31-b019-47ab-82c7-f329f0ac9cbb")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "GND" input
-			(at 154.94 102.87 180)
-			(uuid "9abb5443-e75b-40df-a060-13d0ffb2abcb")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "3V3" input
-			(at 154.94 78.74 180)
-			(uuid "5484a367-19c2-4b4e-ad3f-fc96de19066a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "EMIT" input
-			(at 154.94 88.9 180)
-			(uuid "ba5108a3-f083-4ecc-a384-b6e8b2b95080")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "5V" input
-			(at 154.94 74.93 180)
-			(uuid "09224e5b-3843-44b9-bed7-f67324df21b5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/3427be82-3e47-4ebd-9c5b-14c03144c156"
-					(page "13")
 				)
 			)
 		)
@@ -3046,102 +2340,6 @@
 		)
 	)
 	(sheet
-		(at 110.49 72.39)
-		(size 24.13 33.02)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "689b220a-beb1-4e59-bc4a-bdd2918b0db4")
-		(property "Sheetname" "One_Emitter_Receiver5"
-			(at 110.49 71.6784 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "One_Emitter_Receiver.kicad_sch"
-			(at 110.49 105.9946 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "RECEIV" output
-			(at 134.62 88.9 0)
-			(uuid "7584d655-8dc4-41da-914a-f8c5ee7ba205")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "GND" input
-			(at 110.49 102.87 180)
-			(uuid "420f534b-ab6e-4c1f-a1df-7a34b0ace805")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "3V3" input
-			(at 110.49 78.74 180)
-			(uuid "cd72e74e-0032-487b-9ac4-ef051cb917d5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "EMIT" input
-			(at 110.49 88.9 180)
-			(uuid "d87ef7b4-dd0b-41ba-ad09-2dfb260ff953")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "5V" input
-			(at 110.49 74.93 180)
-			(uuid "b9029231-4f73-4326-9ce2-bbfaca529d20")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "Micromouse_PCB"
-				(path "/9f13efa1-6bd5-4a7e-a4ab-2916a4570f81/3427be82-3e47-4ebd-9c5b-14c03144c156"
-					(page "12")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 66.04 25.4)
 		(size 24.13 33.02)
 		(exclude_from_sim no)
@@ -3238,7 +2436,7 @@
 		)
 	)
 	(sheet
-		(at 200.66 25.4)
+		(at 110.49 66.04)
 		(size 24.13 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3254,7 +2452,7 @@
 		)
 		(uuid "d58617d8-170a-4968-846b-6324ce4ef2a8")
 		(property "Sheetname" "One_Emitter_Receiver4"
-			(at 200.66 24.6884 0)
+			(at 110.49 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3265,7 +2463,7 @@
 			)
 		)
 		(property "Sheetfile" "One_Emitter_Receiver.kicad_sch"
-			(at 200.66 59.0046 0)
+			(at 110.49 99.6446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3276,7 +2474,7 @@
 			)
 		)
 		(pin "RECEIV" output
-			(at 224.79 41.91 0)
+			(at 134.62 82.55 0)
 			(uuid "3c870351-c60f-4dc5-9ef8-1fcf0058a03d")
 			(effects
 				(font
@@ -3286,7 +2484,7 @@
 			)
 		)
 		(pin "GND" input
-			(at 200.66 55.88 180)
+			(at 110.49 96.52 180)
 			(uuid "3a513994-c056-4489-a791-a0e3104db2bb")
 			(effects
 				(font
@@ -3296,7 +2494,7 @@
 			)
 		)
 		(pin "3V3" input
-			(at 200.66 31.75 180)
+			(at 110.49 72.39 180)
 			(uuid "2aa9f190-839c-45a7-9317-036c87974543")
 			(effects
 				(font
@@ -3306,7 +2504,7 @@
 			)
 		)
 		(pin "EMIT" input
-			(at 200.66 41.91 180)
+			(at 110.49 82.55 180)
 			(uuid "e5793e05-edaa-44fa-abbb-b1cd196ca865")
 			(effects
 				(font
@@ -3316,7 +2514,7 @@
 			)
 		)
 		(pin "5V" input
-			(at 200.66 27.94 180)
+			(at 110.49 68.58 180)
 			(uuid "926cd89f-0cfa-40bb-a35b-11c2bd1eec1a")
 			(effects
 				(font
